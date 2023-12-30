@@ -18,6 +18,18 @@
 5. Shake to break crust and wait 30 seconds
 6. Start brewing through filter into cup (should take about 1 minute)
 
+#### Immersion Iced Drip
+30G Coffee (finer than pour over) / 266G Water/133G Ice
+1. Insert paper filter and rinse with hot water to preheat
+2. Pour all hot water in first
+3. Pour in ground coffee and quickly mix
+4. Steep for 5 minutes (4 min for Dark roasts)
+5. Place 133G of Ice into carafe
+6. Strain coffee into ice
+7. Once drawn down stir in any unmelted ice
+8. Server over Ice
+
+
 #### V60 Drip Recipe
 15G/20/30G Coffee.  / 250/333/500G Water
 1. Insert paper filter and rinse with hot water to preheat
