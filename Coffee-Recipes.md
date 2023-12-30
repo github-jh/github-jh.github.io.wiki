@@ -1,6 +1,6 @@
 # Coffee Recipes
 
-### Coffee Makers
+## Coffee Makers
 * Hario V60 Drip Decanter 700ml 02 Filter Size **[V6D02]**
 * Hario V60 Switch Immersion 360ml 03 Filter size **[V6S03]**
 * Hario V60 Plastic Coffee Dripper 03 Filter Size **[V6D03]**
@@ -8,7 +8,7 @@
 
 
 
-Hot Coffee
+###Hot Coffee
 
 
 Immersion Drip
