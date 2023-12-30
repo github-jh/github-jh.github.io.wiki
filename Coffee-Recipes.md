@@ -48,7 +48,7 @@
 
 
 ## Toddy Cold Brew
-1 to 2 Coffee to Water concentrate
+1 part Coffee to 2 parts Water concentrate
 12 oz/340G Coffee Coarse Ground
 56 oz/1.65L Water (dual filtration)
 
