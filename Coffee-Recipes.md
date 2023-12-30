@@ -1,5 +1,5 @@
 
-#### Coffee Equipment
+### Equipment
 * Hario V60 Drip Decanter 700ml 02 Filter Size **[V6D02]**
 * Hario V60 Switch Immersion 360ml 03 Filter size **[V6S03]**
 * Hario V60 Plastic Coffee Dripper 03 Filter Size **[V6D03]**
@@ -8,6 +8,7 @@
 * Fellow Stagg EKG Pro Electric Kettle 900ml
 
 
+### Recipes
 
 #### Immersion Drip
 15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
