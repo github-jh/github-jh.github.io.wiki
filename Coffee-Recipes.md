@@ -7,10 +7,6 @@
 * Toddy Cold Brew System **[TCB]**
 
 
-
-### Hot Coffee
-
-
 #### Immersion Drip
 15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
 1. Insert paper filter and rinse with hot water to preheat
@@ -34,6 +30,18 @@
 10. Let drain a little until safe to give it a swirl
 11. Let drain all the way
 
+
+#### Toddy Cold Brew
+1 to 2 Coffee to Water concentrate
+12 oz/340G Coffee Coarse Ground
+64 oz/1.9L Water (dual filtration)
+
+1. Put both filters in Toddy
+2. Pour coffee grounds in
+3. Pour Water in
+4. Mix grounds
+5. Wait 12-24 hours and drain
+6. Makes concentrate at 1 Part coffee to 2 parts water
 
 
 
