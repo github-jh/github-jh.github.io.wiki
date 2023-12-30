@@ -11,7 +11,7 @@
 ### Hot Coffee
 
 
-Immersion Drip
+#### Immersion Drip
 15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
 1. Insert paper filter and rinse with hot water to preheat
 2. Pour all hot water in first
@@ -20,7 +20,7 @@ Immersion Drip
 5. Shake to break crust and wait 30 seconds
 6. Start brewing through filter into cup (should take about 1 minute)
 
-V60 Drip Recipe
+#### V60 Drip Recipe
 15G/20/30G Coffee.  / 250/333/500G Water
 1. Insert paper filter and rinse with hot water to preheat
 2. Add Coffee Grounds and create a little well with finger
