@@ -1,0 +1,45 @@
+# Coffee Recipes
+
+### Coffee Makers
+* Hario V60 Drip Decanter 700ml 02 Filter Size **[V6D02]**
+* Hario V60 Switch Immersion 360ml 03 Filter size **[V6S03]**
+* Hario V60 Plastic Coffee Dripper 03 Filter Size **[V6D03]**
+* Toddy Cold Brew System **[TCB]**
+
+
+
+Hot Coffee
+
+
+Immersion Drip
+15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
+1. Insert paper filter and rinse with hot water to preheat
+2. Pour all hot water in first
+3. Pour in ground coffee and quickly mix
+4. Wait 2 minutes
+5. Shake to break crust and wait 30 seconds
+6. Start brewing through filter into cup (should take about 1 minute)
+
+V60 Drip Recipe
+15G/20/30G Coffee.  / 250/333/500G Water
+1. Insert paper filter and rinse with hot water to preheat
+2. Add Coffee Grounds and create a little well with finger
+3. Tare Scale to zero before adding water
+4. Use hotest water possible for light-med roast, slightly less for dark roast
+5. Start timer and pour water 2g of water per gram of coffee 30/40/60g water, pour on coffee not on paper
+6. Swirl to mix together and let bloom for up to 45 seconds
+7. Pour 60% of total water in next 30 seconds (150/200/300g water)
+8. Slow pour to add 100% water over next 30 seconds
+9. Stir wiuth spoon in both directions once
+10. Let drain a little until safe to give it a swirl
+11. Let drain all the way
+
+
+
+
+
+
+
+
+
+
