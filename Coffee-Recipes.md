@@ -8,9 +8,9 @@
 * Fellow Stagg EKG Pro Electric Kettle 900ml
 
 
-### Recipes
+# Recipes
 
-#### Immersion Drip
+## Immersion Drip
 15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
 1. Insert paper filter and rinse with hot water to preheat
 2. Pour all hot water in first
@@ -19,7 +19,7 @@
 5. Shake to break crust and wait 30 seconds
 6. Start brewing through filter into cup (should take about 1 minute)
 
-#### Immersion Iced Drip
+## Immersion Iced Drip
 30G Coffee (finer than pour over) / 266G Water/133G Ice [75G/L Water]
 1. Insert paper filter and rinse with hot water to preheat
 2. Pour all hot water in first
@@ -31,7 +31,7 @@
 8. Server over Ice
 
 
-#### V60 Drip Recipe
+## V60 Drip Recipe
 15G/20/30G Coffee.  / 250/333/500G Water
 1. Insert paper filter and rinse with hot water to preheat
 2. Add Coffee Grounds and create a little well with finger
@@ -46,7 +46,7 @@
 11. Let drain all the way
 
 
-#### Toddy Cold Brew
+## Toddy Cold Brew
 1 to 2 Coffee to Water concentrate
 12 oz/340G Coffee Coarse Ground
 56 oz/1.65L Water (dual filtration)
