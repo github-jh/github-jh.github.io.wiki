@@ -1,4 +1,3 @@
-# Coffee Recipes
 
 ## Coffee Makers
 * Hario V60 Drip Decanter 700ml 02 Filter Size **[V6D02]**
