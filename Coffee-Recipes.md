@@ -19,7 +19,7 @@
 6. Start brewing through filter into cup (should take about 1 minute)
 
 #### Immersion Iced Drip
-30G Coffee (finer than pour over) / 266G Water/133G Ice
+30G Coffee (finer than pour over) / 266G Water/133G Ice [75G/L Water]
 1. Insert paper filter and rinse with hot water to preheat
 2. Pour all hot water in first
 3. Pour in ground coffee and quickly mix
