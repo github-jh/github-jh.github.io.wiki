@@ -1,5 +1,5 @@
 
-#### Coffee Makers
+#### Coffee Equipment
 * Hario V60 Drip Decanter 700ml 02 Filter Size **[V6D02]**
 * Hario V60 Switch Immersion 360ml 03 Filter size **[V6S03]**
 * Hario V60 Plastic Coffee Dripper 03 Filter Size **[V6D03]**
@@ -33,13 +33,13 @@
 #### Toddy Cold Brew
 1 to 2 Coffee to Water concentrate
 12 oz/340G Coffee Coarse Ground
-64 oz/1.9L Water (dual filtration)
+56 oz/1.65L Water (dual filtration)
 
 1. Put both filters in Toddy
 2. Pour coffee grounds in
 3. Pour Water in
 4. Mix grounds
-5. Wait 12-24 hours and drain
+5. Wait 12-18 hours and drain
 6. Makes concentrate at 1 Part coffee to 2 parts water
 
 
