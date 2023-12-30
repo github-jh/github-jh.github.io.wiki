@@ -4,6 +4,9 @@
 * Hario V60 Switch Immersion 360ml 03 Filter size **[V6S03]**
 * Hario V60 Plastic Coffee Dripper 03 Filter Size **[V6D03]**
 * Toddy Cold Brew System **[TCB]**
+* Fellow Ode Brew Grinder Gen2 SSP MP Burr 100G Coffeee Capacity
+* Fellow Stagg EKG Pro Electric Kettle 900ml
+
 
 
 #### Immersion Drip
