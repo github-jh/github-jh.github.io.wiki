@@ -8,7 +8,7 @@
 * Fellow Stagg EKG Pro Electric Kettle 900ml
 
 
-**### Recipes**
+### Recipes
 
 #### Immersion Drip
 15G Coffee (800-900f) / 250G Water 93-95c (or 20g/333g) [60G/L Water]
